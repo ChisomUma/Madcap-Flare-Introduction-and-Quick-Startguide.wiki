@@ -4,4 +4,6 @@
 
 ## Notable features
 
-## Getting started 
+## Getting started
+
+### Creating first project 
