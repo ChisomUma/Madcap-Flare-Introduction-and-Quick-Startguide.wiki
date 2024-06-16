@@ -5,11 +5,14 @@ _Read Time: 5-10 mins_
 _Author: **Chisom Uma**_
 
 # Table of Content
+1. [What is Madcap Flare?](##What-is-Madcap-Flare?)
+1. [Notable features](##Notable-features)
 
 ## What is Madcap Flare?
 
 ## Notable features
+hshhhdhhdhdhdh
 
 ## Getting started
 
-### Creating first project 
+### Creating the first project 
