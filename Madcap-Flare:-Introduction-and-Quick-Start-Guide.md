@@ -4,7 +4,7 @@ _Read Time: 5-10 mins_
 
 _Author: **Chisom Uma**_
 
-# Introdcution
+# Table of Content
 
 ## What is Madcap Flare?
 
