@@ -1,3 +1,5 @@
+> Disclaimer: This is an example of software documentation and helps content on GitHub Wiki for Chisom Uma's technical writing portfolio. Chisom is not affiliated with Madcap Flare in any way. This is for example purposes only.
+
 # Introdcution
 
 ## What is Madcap Flare?
