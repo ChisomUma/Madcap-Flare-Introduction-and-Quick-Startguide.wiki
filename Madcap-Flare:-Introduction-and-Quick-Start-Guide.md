@@ -2,7 +2,7 @@
 
 _Read Time: 5-10 mins_
 
-_Author: Chisom Uma_
+_Author: **Chisom Uma**_
 
 # Introdcution
 
