@@ -4,6 +4,8 @@ _Read Time: 5-10 mins_
 
 _Author: **Chisom Uma**_
 
+_Target audience: **Junior technical writers who want to learn how to get started with Madcap Flare**_
+
 # Table of Content
 1. [What is Madcap Flare?](##What-is-Madcap-Flare?)
 1. [Notable features](##Notable-features)
